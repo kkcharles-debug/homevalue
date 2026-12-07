@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Your Home Value Snapshot | Charles on Long Island</title>
+<meta name="description" content="A free, private look at your home's value and your local market.">
+<meta name="theme-color" content="#014B7B">
+<style>
+@font-face{font-family:Outfit;src:url(assets/Outfit.ttf) format("truetype");font-weight:100 900;font-display:swap}
+:root{--navy:#014B7B;--navy2:#013a5f;--gold:#EFCB90;--gold2:#c99a45;--ink:#14283a;--mut:#5a6b7b;--bg:#f6f8fb;--card:#fff;--line:#e3e9f0}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:Outfit,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;font-size:16px}
+img{max-width:100%;display:block}
+a{color:var(--navy)}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+header.top{background:var(--navy);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;padding:10px 18px}
+header.top img.logo{width:52px;height:52px}
+header.top .brk{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);text-align:right;line-height:1.3}
+.hero{position:relative;color:#fff;background:#0b2a40}
+.hero img.ph{width:100%;height:430px;object-fit:cover;object-position:40% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(1,40,66,.15) 0%,rgba(1,40,66,.35) 40%,rgba(1,40,66,.92) 100%)}
+.hero .copy{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 18px 22px}
+.hero .copy .in{max-width:684px;margin:0 auto}
+.kick{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{margin:4px 0 6px;font-size:32px;line-height:1.1;font-weight:800}
+.hero p{margin:0;font-size:16px;opacity:.95}
+.addr{display:inline-block;margin-top:10px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.3);padding:6px 12px;border-radius:99px;font-weight:600;font-size:14px}
+.credit{position:absolute;right:8px;top:8px;z-index:3;font-size:10px;background:rgba(0,0,0,.45);color:#fff;padding:2px 7px;border-radius:99px}
+.cta-row{padding:16px 0 0}
+.btn{display:block;text-align:center;background:var(--gold);color:var(--navy);font-weight:800;font-size:18px;padding:15px 18px;border-radius:14px;text-decoration:none;border:0;width:100%;cursor:pointer;font-family:inherit;box-shadow:0 6px 18px rgba(1,75,123,.18)}
+.btn.sec{background:#fff;color:var(--navy);border:2px solid var(--navy);box-shadow:none;margin-top:10px;font-size:16px}
+section{padding:26px 0 4px}
+h2{font-size:24px;line-height:1.15;margin:0 0 4px;color:var(--navy);font-weight:800}
+.sub{color:var(--mut);margin:0 0 14px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 2px 10px rgba(20,40,58,.05)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-size:22px;color:var(--navy);line-height:1.15}
+.stat small{display:block;font-size:12.5px;color:var(--mut);line-height:1.35;margin-top:2px}.stat span{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.src{font-size:12px;color:var(--mut);margin-top:10px}
+.last{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;background:#eef5fb;border:1px solid #d3e4f2;border-radius:14px;padding:12px 14px}
+.last b{font-size:22px;color:var(--navy)}
+.comp{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.comp:last-child{border-bottom:0}
+.comp .a{font-weight:700}.comp .d{font-size:13px;color:var(--mut)}
+.comp .p{text-align:right;font-weight:800;color:var(--navy);white-space:nowrap}
+.comp .p small{display:block;font-weight:500;color:var(--mut);font-size:12px}
+.est{margin-top:12px;border-radius:16px;padding:18px;background:linear-gradient(135deg,var(--navy),#0a6aa8);color:#fff}
+.est .lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.est .rng{font-size:32px;font-weight:800;line-height:1.1;margin:4px 0}
+.est p{margin:0;font-size:13px;opacity:.9}
+.rpr{border:2px dashed #e0a73a;background:#fffaf0;border-radius:16px;padding:16px}
+.rpr h3{margin:0 0 8px;font-size:17px;color:#7a5200}
+.rpr .row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid #f0dfb8;font-size:14px}
+.rpr .row:first-of-type{border-top:0}
+.ph-tag{background:#fff0c9;color:#7a5200;border-radius:6px;padding:1px 6px;font-weight:700;font-size:12px}
+.badge{display:inline-block;background:#e0a73a;color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:99px;margin-bottom:8px}
+.form label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}
+.form input[type=text],.form input[type=tel],.form input[type=email],.form select,.form textarea{width:100%;font:inherit;font-size:16px;padding:13px 12px;border:1.5px solid #cfd9e4;border-radius:12px;background:#fff;color:var(--ink)}
+.form input:focus,.form select:focus,.form textarea:focus{outline:3px solid rgba(1,75,123,.25);border-color:var(--navy)}
+.form label.consent{font-weight:400;margin:14px 0}.consent{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:var(--mut);margin:14px 0}
+.consent input{margin-top:3px;width:20px;height:20px;flex:none}
+.hp{position:absolute;left:-9999px;opacity:0}
+#msg{display:none;margin-top:12px;padding:12px;border-radius:12px;font-weight:600}
+#msg.ok{display:block;background:#e7f6ec;color:#176b3a}#msg.err{display:block;background:#fdeceb;color:#a02a22}
+.agent{display:flex;gap:14px;align-items:center}
+.agent img{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+footer{background:var(--navy2);color:#d6e4ef;margin-top:34px;padding:26px 0 40px;font-size:12.5px}
+footer img.iar{width:210px;margin-bottom:10px}
+footer .eho{display:flex;gap:8px;align-items:center;margin:10px 0}
+footer a{color:var(--gold)}
+footer p{margin:8px 0}
+.stick{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px}
+.stick a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:12px 8px;border-radius:12px;font-size:15px}
+.stick .c{background:var(--navy);color:#fff}.stick .f{background:var(--gold);color:var(--navy)}
+body{padding-bottom:76px}
+@media(min-width:700px){.hero img.ph{height:460px}.hero h1{font-size:44px}.stick{display:none}body{padding-bottom:0}}
+
+.est .sm{margin-top:10px;font-size:13px;opacity:.9}
+.bar{position:relative;height:8px;border-radius:99px;background:rgba(255,255,255,.25);margin:16px 6px 6px}
+.bar i{position:absolute;top:-5px;width:18px;height:18px;border-radius:50%;background:var(--gold);border:3px solid #fff;transform:translateX(-50%);box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.barlab{display:flex;justify-content:space-between;font-size:13px;font-weight:600}
+.blk{margin-bottom:18px}.blk h3{margin:0 0 8px;font-size:16px;color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img class="logo" src="assets/logo.png" alt="Charles on Long Island" width="52" height="52">
+  <div class="brk">Keita Charles<br>Island Advantage Realty</div>
+</div></header>
+
+<div class="hero">
+  <img class="ph" src="assets/hero.jpg" alt="Front of 23 Jefferson Pl" fetchpriority="high">
+  <div class="credit">Photo: Google Street View (demo)</div>
+  <div class="copy"><div class="in">
+    <div class="kick">Your home value snapshot</div>
+    <h1>Hi, neighbor!<br>Here&rsquo;s a quick look at your home.</h1>
+    <span class="addr">23 Jefferson Pl, Hempstead, NY 11550</span>
+  </div></div>
+</div>
+
+<main class="wrap">
+  <div class="cta-row">
+    <a class="btn" href="#report">Get my full home value report (free)</a>
+    <a class="btn sec" href="tel:+15168472701">Call or text (516) 847-2701</a>
+  </div>
+
+  <section id="snapshot">
+    <h2>Your property snapshot</h2>
+    <p class="sub">What the records show about your home.</p>
+    <div class="grid"><div class="stat"><span>Property type</span><b>Single family</b></div><div class="stat"><span>Bathrooms</span><b>1</b></div><div class="stat"><span>Living area</span><b>1,386 sq ft</b></div><div class="stat"><span>Lot size</span><b>5,000 sq ft</b></div><div class="stat"><span>Year built</span><b>1912</b></div></div>
+    
+    <p class="src">Sources: RPR® (Realtors Property Resource) property record. Property records can contain errors; we&rsquo;ll confirm details with you.</p>
+  </section>
+
+  <section id="value"><h2>Your estimated value</h2><p class="sub">A data-based estimate for your home.</p>
+    <div class="est"><div class="lbl">RPR® Value estimate (Realtors Property Resource), as of 11/28/2026</div>
+      <div class="rng">$718,550</div>
+      <div class="bar"><i style="left:50%"></i></div>
+      <div class="barlab"><span>$618,000</span><span>$819,100</span></div>
+      <p class="sm">Estimated range: $618,000 &ndash; $819,100. This is an automated estimate, <b>not an appraisal and not a guarantee</b> of what your home would sell for. A personal review of condition, updates and your street will refine it.</p></div>
+    <p class="src">Source: RPR&reg; (Realtors Property Resource) valuation model, as of 11/28/2026.</p></section>
+
+  <section id="comps"><h2>Recent sales near you</h2><p class="sub">Closed sales in ZIP 11550 of similar-size homes, from public OneKey MLS data.</p>
+    <div class="card"><div class="comp"><div><div class="a">195 Alabama Ave</div><div class="d">4 bd &middot; 2 ba &middot; 1,357 sq ft<br>Closed Nov 20, 2026 &middot; OneKey #1040234<br><i>Source: Estately (OneKey MLS data)</i></div></div><div class="p">$653,000<small>$481/sq ft</small></div></div><div class="comp"><div><div class="a">528 Stratford Rd</div><div class="d">4 bd &middot; 1 ba &middot; 1,109 sq ft<br>Closed Dec 2, 2026 &middot; OneKey #1035728<br><i>Source: Estately (OneKey MLS data)</i></div></div><div class="p">$649,999<small>$586/sq ft</small></div></div><div class="comp"><div><div class="a">171 Allen St</div><div class="d">3 bd &middot; 2 ba &middot; 1,150 sq ft<br>Closed Nov 30, 2026 &middot; OneKey #1020954<br><i>Source: Estately (OneKey MLS data)</i></div></div><div class="p">$635,000<small>$552/sq ft</small></div></div><div class="comp"><div><div class="a">626 Mead Terrace</div><div class="d">3 bd &middot; 2 ba &middot; 1,216 sq ft<br>Closed Nov 16, 2026 &middot; OneKey #1024791<br><i>Source: Estately (OneKey MLS data)</i></div></div><div class="p">$660,000<small>$543/sq ft</small></div></div><div class="comp"><div><div class="a">22 Flint Ave</div><div class="d">3 bd &middot; 2 ba &middot; 1,732 sq ft<br>Closed Nov 17, 2026 &middot; OneKey #1050198<br><i>Source: Estately (OneKey MLS data)</i></div></div><div class="p">$685,000<small>$395/sq ft</small></div></div></div>
+    <p class="src">Sale data is public MLS information displayed by third-party sites; it may contain errors. These sales are shown for context and are not an appraisal.</p></section>
+
+  <section id="market"><h2>Your local market</h2><p class="sub">Recent figures for your area.</p><div class="blk"><h3>ZIP 11550 (Hempstead) · RPR® market data</h3><div class="grid"><div class="stat"><span>Median sold price</span><b>$710,000</b><small>October 2026</small></div><div class="stat"><span>Median estimated value</span><b>$696,670</b><small>November 2026</small></div><div class="stat"><span>12-month change</span><b>+2.1%</b><small>estimated value</small></div></div><p class="src">Source: RPR® (Realtors Property Resource), ZIP 11550 market stats, pulled Dec 6, 2026.</p></div><div class="blk"><h3>Nassau County, single-family homes · October 2026</h3><div class="grid"><div class="stat"><span>Median sale price</span><b>$871,000</b><small>+4.9% vs. Oct 2025 ($830,000)</small></div><div class="stat"><span>12-month median</span><b>$860,000</b><small>+4.2%</small></div><div class="stat"><span>Days to sell</span><b>44 days</b><small>average days on market until sale (Oct 2025: 47)</small></div><div class="stat"><span>Homes for sale</span><b>2,288</b><small>month-end inventory (+2.4%)</small></div></div><p class="src">Source: <a href="https://www.lirealtor.com/docs/default-source/default-document-library/nassaucounty9b4a2947-27a4-464d-93a6-dcbffb7aa432.pdf?sfvrsn=1a84764f_1" rel="noopener">OneKey MLS Local Market Update, Nassau County, Oct 2026 (via Long Island Board of REALTORS)</a>.</p></div></section>
+
+  <section id="report">
+    <h2>Get your full, detailed home value report</h2>
+    <p class="sub">Free and private. No obligation. I&rsquo;ll personally put it together for 23 Jefferson Pl.</p>
+    <div class="card form">
+      <form id="f" method="post" action="FORM_ACTION" novalidate>
+        <input type="hidden" name="property" value="23 Jefferson Pl, Hempstead, NY 11550">
+        <input type="hidden" name="page" value="23-jefferson-pl-g00f">
+        <input type="hidden" name="source" value="postcard-qr">
+        <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label for="n">Name</label><input id="n" name="name" type="text" autocomplete="name" required>
+        <label for="p">Mobile phone</label><input id="p" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+        <label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" inputmode="email" required>
+        <label for="t">When are you thinking of making a move?</label>
+        <select id="t" name="timeline" required>
+          <option value="">Choose one</option><option>0&ndash;3 months</option><option>3&ndash;6 months</option><option>6&ndash;12 months</option><option>Just curious</option>
+        </select>
+        <label for="u">Anything you&rsquo;ve updated in the home? <span style="font-weight:400;color:var(--mut)">(optional)</span></label>
+        <textarea id="u" name="updates" rows="3" placeholder="Kitchen, baths, roof, windows, finished basement&hellip;"></textarea>
+        <label class="consent"><input type="checkbox" name="tcpa_consent" value="yes" required>
+          <span>I agree that Keita Charles and Island Advantage Realty may call or text me at the number above about my request, including with automated technology. Consent is not a condition of any purchase or service. Message and data rates may apply. Reply STOP to opt out.</span></label>
+        <button class="btn" type="submit">Send me my free report</button>
+        <div id="msg" role="status"></div>
+      </form>
+    </div>
+    <p class="src">Your information is kept private and used only to prepare your report and contact you about it. It is never sold.</p>
+  </section>
+
+  <section>
+    <div class="card agent">
+      <img src="assets/keita.jpg" alt="Keita Charles" width="76" height="76">
+      <div><b style="font-size:18px">Keita Charles</b><br>Licensed Real Estate Salesperson<br><a href="tel:+15168472701">(516) 847-2701</a></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <img class="iar" src="assets/iar-logo.png" alt="Island Advantage Realty">
+  <p><b>Keita Charles</b>, Licensed Real Estate Salesperson, NY License #40CH0988043<br>
+  Island Advantage Realty &middot; 360 Motor Pkwy, Ste 200A, Hauppauge, NY 11788<br>
+  <a href="tel:+15168472701">(516) 847-2701</a> &middot; Office (631) 351-6000</p>
+  <div class="eho"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 1 29 12.5H25V29H5V12.5H1Z" fill="#fff"/><rect x="9" y="16" width="12" height="2.6" fill="#013a5f"/><rect x="9" y="21" width="12" height="2.6" fill="#013a5f"/></svg><b>EQUAL HOUSING OPPORTUNITY</b></div>
+  <p>If your property is currently listed with a broker, this is not a solicitation.</p>
+  <p><b>Estimate only.</b> Value estimates on this page are computer-generated from public and MLS data. They are not appraisals, offers, or guarantees of price. Actual market value depends on condition, timing and buyer demand. Market statistics are from the sources cited and may cover a wider area than your street.</p>
+  <p><b>Privacy.</b> Information you submit is used only to prepare your report and contact you about it, and is not sold or shared for third-party marketing.</p>
+</div></footer>
+
+<div class="stick"><a class="c" href="tel:+15168472701">Call / text</a><a class="f" href="#report">Free report</a></div>
+
+<script>
+(function(){
+  var f=document.getElementById('f'),m=document.getElementById('msg');
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault(); m.className='';
+    if(!f.checkValidity()||!f.tcpa_consent.checked){m.className='err';m.textContent='Please fill in each field and check the consent box.';return;}
+    if(f.company_website.value){return;}
+    var action=f.getAttribute('action');
+    if(action==='FORM_ACTION'){m.className='ok';m.textContent='Demo mode: the form is not connected yet, so nothing was sent.';return;}
+    fetch(action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
+      if(r.ok){f.reset();m.className='ok';m.textContent='Thank you! I will send your report soon. Keita';}else{throw 0}
+    }).catch(function(){m.className='err';m.textContent='Something went wrong. Please call or text (516) 847-2701.';});
+  });
+})();
+</script>
+</body>
+</html>
